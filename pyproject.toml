@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "claude-wechat-bridge"
+version = "1.0.0"
+description = "Bidirectional local-memory sync between WeChat and local AI coding agents (Claude Code, Codex, etc.)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "darkotan"},
+]
+requires-python = ">=3.10"
+keywords = ["wechat", "claude", "claude-code", "memory", "proxy", "llm", "weclaw"]
+
+[project.urls]
+Homepage = "https://github.com/darkotan/claude-wechat-bridge"
+Source = "https://github.com/darkotan/claude-wechat-bridge"

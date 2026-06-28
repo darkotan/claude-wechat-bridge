@@ -2,7 +2,17 @@
 
 **Bidirectional local-memory sync between WeChat and your local AI coding agents (Claude Code, Codex, etc.)**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  <a href="README.zh.md">🇨🇳 中文</a> •
+  <a href="https://github.com/darkotan/claude-wechat-bridge">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.10+-blue?logo=python">
+  <img src="https://img.shields.io/badge/license-MIT-green">
+  <img src="https://img.shields.io/badge/weclaw-ready-orange">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen">
+</p>
 
 ---
 
